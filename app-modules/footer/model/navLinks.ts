@@ -1,5 +1,3 @@
-export const privacyHref = '#';
-
 export default [
   {
     label: 'О компании',

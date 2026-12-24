@@ -1,5 +1,9 @@
 <template>
-  <p class="policy-accept" :class="[ `policy-accept--${design}`, `policy-accept--${size}` ]">Нажимая на кнопку, вы соглашаетесь с <a :href="privacyPolicyHref" target="_blank">Политикой конфиденциальности</a></p>
+  <p class="policy-accept" :class="[ `policy-accept--${design}`, `policy-accept--${size}` ]">
+    Я даю <a :href="agreePolicyHref" target="_blank">согласие</a>
+    на&nbsp;обработку моих персональных данных в&nbsp;соответствии
+    с&nbsp;<a :href="privacyPolicyHref" target="_blank">Политикой конфиденциальности</a>
+  </p>
 </template>
 
 <script setup lang="ts">
@@ -11,7 +15,7 @@
     { design: 'light', size: 'md' },
   );
 
-  const { privacyPolicyHref } = storeToRefs(useContactsStore());
+  const { privacyPolicyHref, agreePolicyHref } = storeToRefs(useContactsStore());
 </script>
 
 <style scoped lang="scss">
